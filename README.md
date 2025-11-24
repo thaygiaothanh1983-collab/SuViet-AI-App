@@ -1,2 +1,2 @@
-# SuViet-AI-App
+# CHINH PHỤC SỬ VIỆT-AI-App
 HỌC LỊCH SỬ THẬT LÀ ĐƠN GIẢN
